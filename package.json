@@ -1,0 +1,8 @@
+{
+  "name": "fonoaudiologia-landing-page-2",
+  "version": "1.0.0",
+  "description": "Landing Page — Clínica de Fonoaudiologia",
+  "scripts": {
+    "dev": "npx -y serve@latest -l 3457 ."
+  }
+}
